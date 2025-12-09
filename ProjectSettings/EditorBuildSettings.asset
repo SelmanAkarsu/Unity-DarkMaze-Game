@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: 8ea1b6b8a48a96c4da80d051d58e3f4d
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: ec2819bb3299aee48bac2b1d38edc9ba
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Level3.Unity
+    guid: 8a4570b57e7e2f3439ca96c2980de1ba
+  - enabled: 1
+    path: Assets/Scenes/End.unity
+    guid: 640895f5ee5e03248837a0f14bddccf4
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0

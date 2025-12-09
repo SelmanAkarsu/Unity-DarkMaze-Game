@@ -1,0 +1,33 @@
+# Unity dışlanacak klasörler
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+# Unity dışlanmaması gerekenler (önemli!)
+!Assets/
+!ProjectSettings/
+!Packages/
+
+# VS Code vs. editör dosyaları
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
